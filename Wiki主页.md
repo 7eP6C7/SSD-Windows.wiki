@@ -10,6 +10,8 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 [点我加入](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
+发言内容几乎无限制，但是发表过于傻逼的言论依然会被BAN
+
 ## Telegram Close Beta Group - Telegram内测群
 
 [点我加入](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 招收内测小白鼠（无薪）
@@ -23,4 +25,14 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 请在桌面上寻找名为[360安全卫士/360安全浏览器]的图标。
 如果可以找到，恭喜，您是。
+```
+
+## Others - 其他
+```
+Q：什么时候发布iOS版？
+A：暂无iOS平台发布计划，因为未购买开发者账户。
+```
+```
+Q：什么时候发布Mac OS X版？
+A：暂无Mac Os X平台发布计划，因为未购买Mac设备。
 ```
