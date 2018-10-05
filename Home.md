@@ -10,7 +10,7 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 [点我加入](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
-发言内容几乎无限制，但是发表过于傻逼的言论依然会被BAN
+发言内容几乎无限制，但是发表过于傻逼的言论依然会被Ban
 
 ## Telegram Close Beta Group - Telegram内测群
 
