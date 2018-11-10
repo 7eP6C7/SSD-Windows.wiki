@@ -1,14 +1,6 @@
-## About - 关于
+# About - 关于
 
-### About \[SSR/SSRR\] - 关于\[SSR/SSRR\]
-
-SSD仅支持AEAD而\[SSR/SSRR\]不支持，SSD和\[SSR/SSRR\]使用了不同的混淆方式
-
-因此**SSD和\[SSR/SSRR\]不兼容且永远不会兼容**
-
-SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先确认机场是否支持
-
-### Design for Airport - 为机场设计
+## - Design for Airport - 为机场设计
 
 商业机场是翻墙界的重要支柱之一（至少我个人认为是这样的）
 
@@ -16,15 +8,23 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 因此\[Desgin for Airport/为机场设计\]是SSD的重要[立项原因、开发理念]之一
 
-## Telegram Open Group - Telegram公开群
+## - About \[SSR/SSRR\] - 关于\[SSR/SSRR\]
+
+SSD仅支持AEAD而\[SSR/SSRR\]不支持，SSD和\[SSR/SSRR\]使用了不同的混淆方式
+
+因此**SSD和\[SSR/SSRR\]不兼容且永远不会兼容**
+
+SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先确认机场是否支持
+
+# Telegram Open Group - Telegram公开群
 
 [点我加入](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
 发言内容几乎无限制，但是发表过于傻逼的言论依然会被Ban
 
-## Telegram Close Beta Group - Telegram内测群
+# Telegram Close Beta Group - Telegram内测群
 
-[点我加入](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 招收内测小白鼠（无薪）
+招收内测小白鼠（无薪）
 
 **仅接纳\[已了解SSD功能、积极参与内测、可以明确描述问题\]的小白鼠**
 
@@ -39,7 +39,9 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 如果可以找到，恭喜，您是
 ```
 
-## Donate - 捐赠
+[点我加入](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
+
+# Donate - 捐赠
 
 为了避免出现“有人被我怼了之后，愤愤地想‘亏我当初还捐赠了SSD，SSD开发者就这么对我，早知道不捐赠了’”之类的情况
 
