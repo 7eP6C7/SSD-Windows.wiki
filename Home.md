@@ -39,7 +39,7 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 如果可以找到，恭喜，您是
 
 如果您在浏览Github时需要开着全页翻译（非划词翻译）
-恭喜，您也是
+抱歉，您也是
 ```
 
 [点我加入](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
