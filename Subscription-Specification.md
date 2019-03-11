@@ -13,11 +13,10 @@ Terminology:
 
 -->
 
-# ShadowsocksD/SSD subscription specification
 
-翻译自[原始简体中文版本](https://github.com/CGDF-Github/SSD-Windows/wiki/%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%E5%8D%8F%E5%AE%9A)/Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%E5%8D%8F%E5%AE%9A)
+Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%E5%8D%8F%E5%AE%9A) by [Darren Wu](https://github.com/Un1Gfn)
 
-Download the subscription link provided by your favorite airport and you will get a plain text file containing a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
+Download the subscription link provided by your airport and you will get a plain text file containing a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
 
 ```
 ssd://eyJhaXJwb3J0IjoiU1NQQU5FTCIsInBvcnQiOjEwMjUsImVuY3J5cHRpb24iOiJhZXMtMTI4LWdjbSIsInBhc3N3b3JkIjoiRzZsODdGIiwic2VydmVycyI6W3siaWQiOjMsInNlcnZlciI6Ind3dy5nb29nbGUuY29tIiwicmVtYXJrcyI6Ilx1N2Y4ZVx1NTZmZCBBIiwicmF0aW8iOjF9LHsiaWQiOjQsInNlcnZlciI6Ind3dy5iYWlkdS5jb20iLCJyZW1hcmtzIjoiXHU0ZTJkXHU1NmZkQiIsInJhdGlvIjowLjV9XX0=
@@ -82,7 +81,7 @@ Name/value pair (w/ sample values)|Type    |Description
 "plugin_options":"obfs=tls..."    |ADDON   |Default options for [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin, if any.
 "traffic_used":0.1                |OPTIONAL|Data usage (GB) **at the time when you download the subscription link**:warning:
 "traffic_total":0.1               |OPTIONAL|Your current data plan (GB). "-1" if you have an unlimited data plan. 
-"expiry":"2019-01-01 00:00:00"    |OPTIONAL|When your account expires or when the subscription URL expires.
+"expiry":"2019-01-01 00:00:00"    |OPTIONAL|When your account expires or when the subscription URL expires. Do not use  illegal time strings such as 0000-00-00.
 "url":"https://"                  |OPTIONAL|The subscription URL.
 
 Each value in the `servers` array may contain the following name/value pairs
