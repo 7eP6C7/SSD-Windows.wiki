@@ -51,8 +51,8 @@ ssd://eyJhaXJwb3J0IjoiU1NQQU5FTCIsInBvcnQiOjEwMjUsImVuY3J5cHRpb24iOiJhZXMtMTI4LW
 "plugin":"simple-obfs"        |扩展|插件，[v2ray/simple-obfs/kcptun]，注：<br/>simple-obfs（已被上游已废弃）、<br/>kcptun（部分平台无法实现）不强制要求支持
 "plugin_options":"obfs=tls..."|扩展|插件选项
 |                             |
-"traffic_used":0.1            |可选|（从机场看来）已消耗的流量，单位G
-"traffic_total":0.1           |可选|机场分配的总流量，单位G，<br/>如果为-1则表示流量不限制
+"traffic_used":0.1            |可选|（从机场看来）已消耗的流量，单位GB
+"traffic_total":0.1           |可选|机场分配的总流量，单位GB，<br/>如果为-1则表示流量不限制
 "expiry":"2019-01-01 00:00:00"|可选|[账户有效期/订阅链接有效期]，<br/>请勿使用0000-00-00等非法时间字符串
 "url":"https://"              |可选|订阅链接
 
