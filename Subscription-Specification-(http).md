@@ -16,7 +16,7 @@ Terminology:
 
 Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%E5%8D%8F%E5%AE%9A) by [Darren Wu](https://github.com/Un1Gfn)
 
-Download the subscription link provided by your airport and you will get a plain text file containing a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
+Download the subscription link provided by your [SOCKS5 service provider](https://www.google.com/search?q=socks5+service+provider) and you will get a plain text file containing a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
 
 ```
 ssd://eyJhaXJwb3J0IjoiU1NQQU5FTCIsInBvcnQiOjEwMjUsImVuY3J5cHRpb24iOiJhZXMtMTI4LWdjbSIsInBhc3N3b3JkIjoiRzZsODdGIiwic2VydmVycyI6W3siaWQiOjMsInNlcnZlciI6Ind3dy5nb29nbGUuY29tIiwicmVtYXJrcyI6Ilx1N2Y4ZVx1NTZmZCBBIiwicmF0aW8iOjF9LHsiaWQiOjQsInNlcnZlciI6Ind3dy5iYWlkdS5jb20iLCJyZW1hcmtzIjoiXHU0ZTJkXHU1NmZkQiIsInJhdGlvIjowLjV9XX0=
