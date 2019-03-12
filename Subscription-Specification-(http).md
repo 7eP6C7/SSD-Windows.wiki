@@ -13,8 +13,7 @@ Terminology:
 
 -->
 
-
-Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/%E8%AE%A2%E9%98%85%E9%93%BE%E6%8E%A5%E5%8D%8F%E5%AE%9A) by [Darren Wu](https://github.com/Un1Gfn)
+Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/订阅链接协定/bdb950ba2dd640bf657ca54aa17ac97c1d55c6c0) by [Darren Wu](https://github.com/Un1Gfn).
 
 Download the subscription link provided by your [SOCKS5 service provider](https://www.google.com/search?q=socks5+service+provider) and you will get a plain text file containing a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
 
