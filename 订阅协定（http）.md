@@ -46,7 +46,7 @@ ssd://eyJhaXJwb3J0IjoiU1NQQU5FTCIsInBvcnQiOjEwMjUsImVuY3J5cHRpb24iOiJhZXMtMTI4LW
 "port":1025               |必须|机场默认端口
 "encryption":"aes-128-gcm"|必须|机场默认加密，仅需支持AEAD
 "password":"G6l87F"       |必须|机场默认密码
-"servers":                |必须|机场服务器数组
+"servers":\[\]            |必须|机场服务器数组
 |                         |
 "plugin":"simple-obfs"        |扩展|插件，[v2ray/simple-obfs/kcptun]，注：<br/>simple-obfs（已被上游已废弃）、<br/>kcptun（部分平台无法实现）不强制要求支持
 "plugin_options":"obfs=tls..."|扩展|插件选项
