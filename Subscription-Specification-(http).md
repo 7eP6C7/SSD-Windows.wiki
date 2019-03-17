@@ -1,17 +1,17 @@
-<!--
+<details><summary>
+Terminology
+</summary>
 
-Terminology:
+en_US|zh_CN|
+:-|:-|
+[name/value pairs](https://www.json.org/)|字段
+[root object](https://stackoverflow.com/questions/18411145/root-object-or-no-what-is-the-best-practice-for-api-responses)|主字段
+subscription URL|订阅链接
+server address|服务器地址
+[client](https://en.wikipedia.org/wiki/Client_(computing))|客户端
+"Airport"([Proxy service provider](https://www.google.com/search?q=proxy+service+provider))|机场
 
-|en_US|zh_CN|
-|:-|:-|
-|[name/value pairs](https://www.json.org/)|字段|
-|[root object](https://stackoverflow.com/questions/18411145/root-object-or-no-what-is-the-best-practice-for-api-responses)|主字段|
-|subscription URL|订阅链接|
-|server address|服务器地址|
-|[client](https://en.wikipedia.org/wiki/Client_(computing))|客户端|
-|[Proxy service provider](https://www.google.com/search?q=proxy+service+provider)|机场|
-
--->
+</details>
 
 Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/订阅协定（http）) by [Darren Wu](https://github.com/Un1Gfn).
 
@@ -80,7 +80,7 @@ Name/value pair (w/ sample values)|Type    |Description
 "servers":\[\]                    |REQUIRED|Array of servers provided by your "Airport".
 "plugin":"simple-obfs"            |EXTEND  |Default [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin to use. The value should be one of "[v2ray](https://github.com/shadowsocks/v2ray-plugin)", "[simple-obfs](https://github.com/shadowsocks/simple-obfs)" or "[kcptun](https://github.com/xtaci/kcptun)". [simple-obfs](https://github.com/shadowsocks/simple-obfs) is abandoned by upstream (preceded by [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)) while [kcptun](https://github.com/xtaci/kcptun) is currently unavailable on some OS<sup color=red>citation needed</sup>. Client support for [simple-obfs](https://github.com/shadowsocks/simple-obfs) and [kcptun](https://github.com/xtaci/kcptun) are OPTIONAL.
 "plugin_options":"obfs=tls..."    |EXTEND  |Default options for [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin, if any.
-"traffic_used":0.1                |OPTIONAL|Data usage (GB) **at the time when the subscription link requested**:warning:
+"traffic_used":0.1                |OPTIONAL|Data usage (GB) **at the time when the subscription link is requested**:warning:
 "traffic_total":0.1               |OPTIONAL|Your current data plan (GB). "-1" if you have an unlimited data plan. 
 "expiry":"2019-01-01 00:00:00"    |OPTIONAL|When your account expires or when the subscription URL expires. Do not use  illegal time strings such as 0000-00-00.
 "url":"https://"                  |OPTIONAL|The subscription URL.
