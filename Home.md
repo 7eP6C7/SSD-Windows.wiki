@@ -18,9 +18,9 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 # Open Group - 公开群组
 
-[Discord](https://discord.gg/tNKMSwA)
+[点我加入 Discord](https://discord.gg/tNKMSwA)
 
-[Telegram](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
+[点我加入 Telegram](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
 发言内容几乎无限制，但是发表过于傻逼的言论依然会被Ban
 
@@ -46,7 +46,7 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 
 \[Discord 正在筹建中。。。\]
 
-[Telegram](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
+[点我加入 Telegram](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
 
 # Donate - 捐赠
 
