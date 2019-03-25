@@ -16,13 +16,15 @@ SSD仅支持AEAD而\[SSR/SSRR\]不支持，SSD和\[SSR/SSRR\]使用了不同的�
 
 SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先确认机场是否支持
 
-# Telegram Open Group - Telegram公开群
+# Open Group - 公开群组
 
-[点我加入](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
+[Discord](https://discord.gg/tNKMSwA)
+
+[Telegram](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
 发言内容几乎无限制，但是发表过于傻逼的言论依然会被Ban
 
-# Telegram Close Beta Group - Telegram内测群
+# Close Beta Group - 内测群组
 
 招收内测小白鼠（无薪）
 
@@ -42,7 +44,9 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 抱歉，您也是
 ```
 
-[点我加入](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
+\[Discord 正在筹建中。。。\]
+
+[Telegram](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
 
 # Donate - 捐赠
 
