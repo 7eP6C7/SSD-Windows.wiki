@@ -78,7 +78,7 @@ Name/value pair (w/ sample values)|Type    |Description
 "encryption":"aes-128-gcm"        |REQUIRED|Default encryption method/cipher. [AEAD Ciphers](https://shadowsocks.org/en/spec/AEAD-Ciphers.html) support are REQUIRED. Support for other ciphers such as [Stream Ciphers](https://shadowsocks.org/en/spec/Stream-Ciphers.html) are OPTIONAL.
 "password":"G6l87F"               |REQUIRED|Default password.
 "servers":\[\]                    |REQUIRED|Array of servers provided by your "Airport".
-"plugin":"simple-obfs"            |EXTEND  |Default [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin to use. The value should be one of "[v2ray](https://github.com/shadowsocks/v2ray-plugin)", "[simple-obfs](https://github.com/shadowsocks/simple-obfs)" or "[kcptun](https://github.com/xtaci/kcptun)". [simple-obfs](https://github.com/shadowsocks/simple-obfs) is abandoned by upstream (preceded by [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)) while [kcptun](https://github.com/xtaci/kcptun) is currently unavailable on some OS<sup color=red>citation needed</sup>. Client support for [simple-obfs](https://github.com/shadowsocks/simple-obfs) and [kcptun](https://github.com/xtaci/kcptun) are OPTIONAL.
+"plugin":"simple-obfs"            |EXTEND  |Default [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin to use. The value should be one of "[v2ray](https://github.com/shadowsocks/v2ray-plugin)", "[simple-obfs](https://github.com/shadowsocks/simple-obfs)" or "[kcptun](https://github.com/xtaci/kcptun)". Client support for [simple-obfs](https://github.com/shadowsocks/simple-obfs) and [kcptun](https://github.com/xtaci/kcptun) are not compulsory because [simple-obfs](https://github.com/shadowsocks/simple-obfs) is abandoned by upstream (preceded by [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)) and [kcptun](https://github.com/xtaci/kcptun) is currently unavailable on some OS<sup color=red>citation needed</sup>.
 "plugin_options":"obfs=tls..."    |EXTEND  |Default options for [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28) plugin, if any.
 "traffic_used":0.1                |OPTIONAL|Data usage (GB) **at the time when the subscription link is requested**:warning:
 "traffic_total":0.1               |OPTIONAL|Your current data plan (GB). "-1" if you have an unlimited data plan. 
@@ -89,14 +89,14 @@ Each value in the `servers` array may contain the following name/value pairs
 
 Name/value pair (w/ sample values)|Type    |Description
 :-                                |:-      |:-
-"server":"www.google.com"         |REQUIRED|[Server’s hostname or IP](https://github.com/shadowsocks/shadowsocks-libev/blob/master/doc/ss-local.asciidoc#options)
-"port"                            |EXTEND  |Overwrites default value in the root object
-"encryption"                      |EXTEND  |Overwrites default value in the root object
-"password"                        |EXTEND  |Overwrites default value in the root object
-"plugin"                          |EXTEND  |Overwrites default value in the root object
-"plugin_options"                  |EXTEND  |Overwrites default value in the root object
-"id":3                            |OPTIONAL|Unique ID of this server among all servers provided by your "Airport". 
-"remarks":"\u7f8e\u56fd A"        |OPTIONAL|Remark/comment of the server. Usually it contains location information of the server. ["\u7f8e\u56fd" is a Unicode string of "美国"](https://www.branah.com/unicode-converter). 美国/The United States of America"
+"server":"www.google.com"         |REQUIRED|[Server’s hostname or IP](https://github.com/shadowsocks/shadowsocks-libev/blob/master/doc/ss-local.asciidoc#options).
+"port"                            |EXTEND  |Overwrites default value in the root object.
+"encryption"                      |EXTEND  |Overwrites default value in the root object.
+"password"                        |EXTEND  |Overwrites default value in the root object.
+"plugin"                          |EXTEND  |Overwrites default value in the root object.
+"plugin_options"                  |EXTEND  |Overwrites default value in the root object.
+"id":3                            |OPTIONAL|Unique ID of this server among all servers provided by your "Airport", and strats at 1. 
+"remarks":"\u7f8e\u56fd A"        |OPTIONAL|Remark/comment of the server. Usually it contains location information of the server. ["\u7f8e\u56fd" is a Unicode string of "美国"(The United States of America")](https://www.branah.com/unicode-converter).
 "ratio":1                         |OPTIONAL|Traffic (data quota) deduction rate<sup color=red>poor translation</sup>. After using 1GB data, you'll get 0.5GB deducted from you total traffic if "ratio":0.5, or 2GB deducted from you total traffic if "ratio":2. Your "Airport" may introduce this rate to direct users to servers with lower load.
 
 ---
