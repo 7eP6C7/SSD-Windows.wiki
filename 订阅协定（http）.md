@@ -69,6 +69,6 @@ servers数组中的server可能包含以下字段：
 "plugin"                 |
 "plugin_options"         |
 |                        |
-"id":3                    |可选|服务器在机场中的唯一ID
+"id":3                    |可选|服务器在机场中的唯一ID，从1开始
 "remarks":"\u7f8e\u56fd A"|可选|服务器备注，此处为简体中文“美国 A”
 "ratio":1                 |可选|服务器流量费率
