@@ -16,10 +16,8 @@ ws://[...].com/subscription?key=v3jsx93j
 成功建立连接后，机场会首先返回包含机场信息的JSON
 ```
 {
-    "airport":"SSPANEL",
-    "port":1025,
-    "encryption":"aes-128-gcm",
-    "password":"G6l87F"
+    "operation":"airport",
+    "name":"SSPANEL"
 }
 ```
 
