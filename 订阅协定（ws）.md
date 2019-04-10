@@ -13,17 +13,15 @@ Still working on it!
 ws://[...].com/subscription?key=v3jsx93j
 ```
 
-成功建立连接后，机场会首先返回包含机场信息的JSON
+成功建立连接后，机场会返回以下JSON：
 ```
-{
-    "operation":"airport",
-    "name":"SSPANEL"
+更新机场信息：{
+    "element":"airport",
+    "name":"SkimShadow"
 }
 ```
-
-服务端后续可能会发送以下JSON：
-```
 新增节点：{
+    "element":"node",
     "operation":"add",
     "nodes":
     [
@@ -43,6 +41,7 @@ ws://[...].com/subscription?key=v3jsx93j
 }
 
 更新节点：{
+    "element":"node",
     "operation":"update",
     "nodesOld":[
         {"id":3}    //仅包含id
@@ -53,6 +52,7 @@ ws://[...].com/subscription?key=v3jsx93j
 }
 
 删除节点：{
+    "element":"node",
     "operation":"remove",
     "nodes":[
         {"id":3}    仅包含id
