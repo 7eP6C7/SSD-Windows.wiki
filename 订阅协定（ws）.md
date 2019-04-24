@@ -58,6 +58,23 @@ ws://[...].com/subscription?key=v3jsx93j
         {"id":3}    仅包含id
     ]
 }
+
+推送通知：{
+    "element":"notice",
+    "notices":[
+        {
+            "type":1,
+            "title":"限时促销",
+            "content":"以下商品八折balabala"
+        }
+    ]
+}
+type为从1开始的数字，有以下类型：
+1：恒常性公告
+2：维护消息
+3：营销活动
+4：业务调整
+其他正整数均被归类为“其他”
 ```
 
 注意：
