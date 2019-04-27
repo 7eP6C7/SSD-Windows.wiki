@@ -95,7 +95,7 @@ Name/value pair (w/ sample values)|Type    |Description
 "password"                        |EXTEND  |Overwrites default value in the root object.
 "plugin"                          |EXTEND  |Overwrites default value in the root object.
 "plugin_options"                  |EXTEND  |Overwrites default value in the root object.
-"id":3                            |OPTIONAL|Unique ID of this server among all servers provided by your "Airport", and strats at 1. 
+"id":3                            |OPTIONAL|Unique ID of this server among all servers provided by your "Airport", and starts at 1. 
 "remarks":"\u7f8e\u56fd A"        |OPTIONAL|Remark/comment of the server. Usually it contains location information of the server. ["\u7f8e\u56fd" is a Unicode string of "美国"(The United States of America")](https://www.branah.com/unicode-converter).
 "ratio":1                         |OPTIONAL|Traffic (data quota) deduction rate<sup color=red>poor translation</sup>. After using 1GB data, you'll get 0.5GB deducted from you total traffic if "ratio":0.5, or 2GB deducted from you total traffic if "ratio":2. Your "Airport" may introduce this rate to direct users to servers with lower load.
 
