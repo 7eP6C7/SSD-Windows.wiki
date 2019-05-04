@@ -19,12 +19,23 @@ wss://[...].com/subscription?key=v3jsx93j
     "element":"airport",
     "name":"Google"
 }
+```
 
-新增节点：{
+客户端向机场获取shadowsocks节点：
+```
+{
     "element":"node",
-    "operation":"add",
-    "nodes":
-    [
+    "type":"shadowsocks"
+}
+//为什么需要这看似多余的一步？Explain later...
+```
+
+机场推送节点情况更新
+```
+{
+    "element":"node",
+    "type":"shadowsocks",
+    "add":[    //新增的节点，可能为空
         {
             "id":3,
             "address":"www.google.com",
@@ -37,25 +48,17 @@ wss://[...].com/subscription?key=v3jsx93j
             "remarks":"\u4e2d\u56fdB",
             "ratio":0.5
         }
-    ]
-}
+    ],
 
-更新节点：{
-    "element":"node",
-    "operation":"update",
-    "nodesOld":[
+    "remove":[    //需要移除的节点，可能为空
         {"id":3}    //仅包含id
     ],
-    "nodesNew":[
-        //同上方新增节点
-    ]
-}
 
-删除节点：{
-    "element":"node",
-    "operation":"remove",
-    "nodes":[
-        {"id":3}    仅包含id
+    "old":[    //需要更新的节点，可能为空
+        {"id":3}    //仅包含id
+    ],
+    "new":[    //新节点信息，与old一一对应
+        ...    //同上方“新增的节点”
     ]
 }
 
