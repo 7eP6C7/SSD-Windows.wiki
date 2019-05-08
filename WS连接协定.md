@@ -37,7 +37,7 @@ wss://[...].com/subscription?key=v3jsx93j
 {
     "element":"node",
     "type":"shadowsocks",
-    "update":[    //新增或更新的节点，可能为空
+    "updates":[    //新增或更新的节点，可能为空
         {
             "id":3,
             "address":"www.google.com",
@@ -52,7 +52,7 @@ wss://[...].com/subscription?key=v3jsx93j
         }
     ],
 
-    "remove":[    //需要移除的节点，可能为空
+    "removes":[    //需要移除的节点，可能为空
         {"id":3}    //仅包含id
     ],
 }
