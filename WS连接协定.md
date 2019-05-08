@@ -37,6 +37,9 @@ wss://[...].com/subscription?key=v3jsx93j
 {
     "element":"node",
     "type":"shadowsocks",
+    "removes":[    //需要移除的节点，可能为空
+        {"id":3}    //仅包含id
+    ],
     "updates":[    //新增或更新的节点，可能为空
         {
             "id":3,
@@ -50,17 +53,17 @@ wss://[...].com/subscription?key=v3jsx93j
             "remarks":"\u4e2d\u56fdB",
             "ratio":0.5
         }
-    ],
-
-    "removes":[    //需要移除的节点，可能为空
-        {"id":3}    //仅包含id
-    ],
+    ]
 }
 
 推送通知：{
     "element":"notice",
-    "notices":[
+    "removes":[
+        {"id":2}
+    ],
+    "updates":[
         {
+            "id":2,
             "type":1,
             "title":"限时促销",
             "content":"以下商品八折balabala"
