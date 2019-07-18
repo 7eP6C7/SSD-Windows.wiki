@@ -13,7 +13,7 @@ server address|服务器地址
 
 </details>
 
-Translated from [the original version in Simplified Chinese](https://github.com/CGDF-Github/SSD-Windows/wiki/订阅协定（http）) by [Darren Wu](https://github.com/Un1Gfn).
+Translated from [the original version in Simplified Chinese](https://github.com/TheCGDF/SSD-Windows/wiki/HTTP订阅协定 by [Darren Wu](https://github.com/Un1Gfn).
 
 [GET](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) the subscription link provided by your "Airport"([Proxy service provider](https://www.google.com/search?q=proxy+service+provider)) and you will get a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). E.g.
 
