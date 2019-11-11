@@ -24,7 +24,7 @@
 
 ## - About \[SSR/SSRR\] - 关于\[SSR/SSRR\]
 
-SSD仅支持AEAD而\[SSR/SSRR\]不支持，SSD和\[SSR/SSRR\]使用了不同的混淆方式
+SSD要求支持AEAD而\[SSR/SSRR\]不支持，SSD和\[SSR/SSRR\]使用了不同的混淆方式
 
 因此**SSD和\[SSR/SSRR\]不兼容且永远不会兼容**
 
@@ -37,30 +37,6 @@ SSD无法使用\[SSR/SSRR\]的订阅链接，如果想使用SSD订阅，请先�
 [点我加入 Telegram](https://t.me/joinchat/GvbhT0wTOirvK5vz5Yi_fQ)
 
 发言内容几乎无限制，但是发表过于傻逼的言论依然会被Ban
-
-# Close Beta Group - 内测群组
-
-招收内测小白鼠（无薪）
-
-**仅接纳\[已了解SSD功能、积极参与内测、可以明确描述问题\]的小白鼠**
-
-请确保自己有\[Windows/Android\]设备以进行测试
-
-**\[萌新/小白/傻逼/潜水党\]勿入**
-
-```
-如何快速判断自己是否是[萌新/小白/傻逼]？
-
-请在桌面上寻找名为[360安全卫士/360安全浏览器]的图标
-如果可以找到，恭喜，您是
-
-如果您在浏览Github时需要开着全页翻译（非划词翻译）
-抱歉，您也是
-```
-
-\[Discord 正在筹建中。。。\]
-
-[点我加入 Telegram](https://t.me/joinchat/GvbhT0vatPxTnqLtUgPe7Q) 
 
 # Donate - 捐赠
 
